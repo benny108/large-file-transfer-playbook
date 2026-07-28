@@ -14,6 +14,16 @@
 - 怎么只补传坏掉的少数文件，而不是重传整个大包；
 - 什么时候应该改用 `rsync` / SFTP / 私有 relay。
 
+## 教学教程
+
+如果你想教学生怎么传大数据，可以直接看：
+
+```text
+docs/large-data-transfer-tutorial.zh-CN.md
+```
+
+链接：[大数据传输教学指南](docs/large-data-transfer-tutorial.zh-CN.md)
+
 ## 一句话结论
 
 大文件传输不要只看文件大小，必须做：

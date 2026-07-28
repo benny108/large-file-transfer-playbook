@@ -1,6 +1,7 @@
 # Large File Transfer Playbook
 
 > 中文版说明见：[README.zh-CN.md](README.zh-CN.md)
+- Tutorial in Chinese: [Large Data Transfer Tutorial](docs/large-data-transfer-tutorial.zh-CN.md)
 
 A practical playbook for transferring large dataset archives across machines when direct LAN transfer is unavailable or unreliable.
 
