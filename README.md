@@ -1,5 +1,7 @@
 # Large File Transfer Playbook
 
+> 中文版说明见：[README.zh-CN.md](README.zh-CN.md)
+
 A practical playbook for transferring large dataset archives across machines when direct LAN transfer is unavailable or unreliable.
 
 This repository documents a robust workflow for:
