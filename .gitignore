@@ -1,0 +1,8 @@
+*.zip
+*.log
+*.pid
+*.tmp
+*.part
+*.partial*
+__pycache__/
+.DS_Store
